@@ -2,7 +2,7 @@
 - [论语](/TheAnalects/)
   - [总览](/TheAnalects/README.md)
 - [大学](/TheGreatLearning/)
-  - [总览](/TheGreatLearning/README.md)
+  - [【零】原文分段](/TheGreatLearning/README.md)
   - [【一】.弘道第2天](/TheGreatLearning/1) 
   - [【二】.弘道第3天](/TheGreatLearning/2)
   - [【三】.弘道第4天](/TheGreatLearning/3)
