@@ -33,4 +33,4 @@
   - [【二十九】.弘道第40天](TheGreatLearning/29)
   - [【三十】.弘道第43天](TheGreatLearning/30)
   - [【三十一】.弘道第44天](TheGreatLearning/31)
-  - [【三十二】汇总(TheGreatLearning/32)
+  - [【三十二】汇总](TheGreatLearning/32)
